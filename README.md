@@ -1,1 +1,0 @@
-# norganic chemistry
