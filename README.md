@@ -1,4 +1,3 @@
-[無機化学　まとめ.html](https://github.com/user-attachments/files/30580394/default.html)
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -217,7 +216,7 @@
 
 <!-- 16 -->
 <div class="question">
-  <p>16. イオン結合の目安として電気陰性度の差が概ね 1.7 より（a）とされる。  
+  <p>16. イオン結合の目安として電気陰性度の差が概ね 1.7 より（a）(大きい・小さい)とされる。  
      マリケンの定義では電気陰性度は第一（b）と第一イオン化エネルギーの平均で表される。  
      正しい組み合わせはどれか？</p>
   <button onclick="toggleAnswer('a16')">答え・解説を表示</button>
@@ -546,13 +545,13 @@
     【解説】<br>
     一般的な強酸の強さは  
     H₂SO₄ ＞HNO₃ ＞ H₃PO₄ ＞ CH₃COOH  
-    よって硝酸が最も強い。
+    よって硫酸が最も強い。
   </div>
 </div>
 
 <!-- 42 -->
 <div class="question">
-  <p>42. 次の中で最も強い酸はどれか？</p>
+  <p>42. 次の中で最も強い酸はHF,HI,HCl,HBrのどれか？</p>
   <button onclick="toggleAnswer('a42')">答え・解説を表示</button>
   <div id="a42" class="answer">
     <strong>答え：ヨウ化水素（HI）</strong><br><br>
@@ -565,7 +564,7 @@
 
 <!-- 43 -->
 <div class="question">
-  <p>43. 次のうちオキソ酸ではないものを選択せよ。</p>
+  <p>43. 硫酸,塩酸,炭酸,硝酸のうちオキソ酸ではないものを選択せよ。</p>
   <button onclick="toggleAnswer('a43')">答え・解説を表示</button>
   <div id="a43" class="answer">
     <strong>答え：塩酸</strong><br><br>
@@ -585,19 +584,6 @@
     pKa = −log(Ka)  
     = −log(4.3 × 10⁻⁷)  
     = 6.37（計算値）
-  </div>
-</div>
-
-<!-- 45 -->
-<div class="question">
-  <p>25. 水素のスペクトル線のうち，可視光領域にある赤，青，藍，紫の色のスペクトル線は，それぞれ①656.2nm, ②486.1nm, ③434.0nm, ④410.1nmの波長を有する。これらの波長は図の上段にあるような比を持つ。</p>
-  <p>分子の数列（9, 16, A, 36)と分母の数列（B, 12, 21,32)から，AとBに相当する数字を予想し，その組み合わせとして正しいものを選択せよ。</p>
-  <img src="C:\Users\kaho owner\OneDrive - 三重大学\3年\html作り\無機化学3.1.png" height="300">
-  <button onclick="toggleAnswer('a45')">答え・解説を表示</button>
-  <div id="a45" class="answer">
-    <strong>答え：A=25, B=5</strong><br><br>
-    【解説】<br>
-    分子：数字^2乗、分母：1×5,2×6,3×7,4×8
   </div>
 </div>
 
@@ -658,8 +644,8 @@
     <strong>答え：Ag⁺</strong><br><br>
     【解説】<br>
     第1属は塩酸で沈殿するイオン（Cl⁻と難溶な塩を作る）。  
-    Ag⁺、Pb²⁺、Hg₂²⁺ が代表。  
-    Ca²⁺、Zn²⁺、Al³⁺は第1属ではない。
+    イオン化傾向が小さい原子、Ag⁺、Pb²⁺、Hg₂²⁺ は陽イオンになりにくく、電子を失いにくいため沈殿しやすい。。  
+    一方、イオン化傾向が大きい原子Ca²⁺、Zn²⁺、Al³⁺は陽イオンになりやすく、電子を失いやすいため沈殿しにくい。よって第1属ではない。
   </div>
 </div>
 
@@ -670,8 +656,8 @@
   <div id="a50" class="answer">
     <strong>答え：Cu²⁺</strong><br><br>
     【解説】<br>
-    溶解度積が小さいほど沈殿しやすい。  
-    CuS・CdS・NiS・MnSより溶解度積が小さい。
+    溶解度積が小さいほどS^2-との親和性が高くなるので沈殿しやすい。  
+    よってできにくさはMnS、NiS、CdS、CuSの順になる。
   </div>
 </div>
 
@@ -679,7 +665,7 @@
 <div class="question">
   <p>51. 光合成の反応式  
      6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂  
-     は次のどれに相当するか？</p>
+     はCの(酸化・還元)のどれに相当するか？</p>
   <button onclick="toggleAnswer('a51')">答え・解説を表示</button>
   <div id="a51" class="answer">
     <strong>答え：炭素の還元</strong><br><br>
@@ -698,13 +684,13 @@
     【解説】<br>
     H の酸化数は +1。  
     NH₄⁺ 全体で +1 なので、  
-    N + 4(+1) = +1 → N = -3。
+    N + 4 = +1 → N = -3。
   </div>
 </div>
 
 <!-- 53 -->
 <div class="question">
-  <p>53. 次の中で最も陽イオンになりやすいものはどれか？</p>
+  <p>53. 次の中で最も陽イオンになりやすいものは「ストロンチウム・セシウム・鉛・カドミウム」のうちどれか？</p>
   <button onclick="toggleAnswer('a53')">答え・解説を表示</button>
   <div id="a53" class="answer">
     <strong>答え：セシウム（Cs）</strong><br><br>
@@ -746,7 +732,7 @@
 
 <!-- 56 -->
 <div class="question">
-  <p>56. ネルンストの式で用いられないものはどれか？</p>
+  <p>56. ネルンストの式で用いられないものはなにか？</p>
   <button onclick="toggleAnswer('a56')">答え・解説を表示</button>
   <div id="a56" class="answer">
     <strong>答え：アボガドロ定数</strong><br><br>
@@ -819,7 +805,7 @@
 
 <!-- 62 -->
 <div class="question">
-  <p>62. 次の窒素の化合物の中で，酸化剤としてのみ働きうるものはどれか？</p>
+  <p>62. 「窒素ガス、アンモニア、硝酸、一酸化窒素」の窒素の化合物の中で，酸化剤としてのみ働きうるものはどれか？</p>
   <button onclick="toggleAnswer('a62')">答え・解説を表示</button>
   <div id="a62" class="answer">
     <strong>答え：硝酸</strong><br><br>
@@ -831,7 +817,7 @@
 
 <!-- 63 -->
 <div class="question">
-  <p>63. 次の物質の中で，不安定であり不均化や分解を受けて別の物質へと変化していくものはどれか？</p>
+  <p>63. 次の物質(二価のマンガンイオン、三価の鉄イオン、酸素、過酸化水素)の中で，不安定であり不均化や分解を受けて別の物質へと変化していくものはどれか？</p>
   <button onclick="toggleAnswer('a63')">答え・解説を表示</button>
   <div id="a63" class="answer">
     <strong>答え：過酸化水素</strong><br><br>
@@ -855,7 +841,7 @@
 
 <!-- 65 -->
 <div class="question">
-  <p>65. 次の合金で，銅を含まないものはどれか？</p>
+  <p>65. 次の(ステンレス鋼、真鍮、ジュラルミン、青銅)合金で，銅を含まないものはどれか？</p>
   <button onclick="toggleAnswer('a65')">答え・解説を表示</button>
   <div id="a65" class="answer">
     <strong>答え：ステンレス鋼</strong><br><br>
@@ -972,12 +958,12 @@
 
 <!-- 75 -->
 <div class="question">
-  <p>75. 酒石酸カリウムナトリウムは次のどれにあたるか？</p>
+  <p>75. 酒石酸カリウムナトリウムは単塩・複塩・錯塩のどれにあたるか？</p>
   <button onclick="toggleAnswer('a75')">答え・解説を表示</button>
   <div id="a75" class="answer">
     <strong>答え：複塩</strong><br><br>
     【解説】<br>
-    酒石酸カリウムナトリウム（ロッシェル塩）は K⁺ と Na⁺ の2種類の陽イオンを含むため複塩に分類される。
+    複塩とは陽イオンと陰イオンの両方もしくは片方が二種類の塩をもつことをいう。酒石酸カリウムナトリウム（ロッシェル塩）は K⁺ と Na⁺ の2種類の陽イオンを含むため複塩に分類される。
   </div>
 </div>
 
@@ -1097,13 +1083,13 @@
 
 <!-- 86 -->
 <div class="question">
-  <p>86. 次の中で最も安定な錯体はどれか？</p>
+  <p>86. 次の中で最も安定な錯体は「[Cu(trien)]²+,[Cu(en)₂]²+,[Cu(NH₃)₄]²+」どれか？</p>
   <button onclick="toggleAnswer('a86')">答え・解説を表示</button>
   <div id="a86" class="answer">
-    <strong>答え：[Cu(NM₃)₄]²⁺</strong><br><br>
+    <strong>答え：[Cu(trien)]²+</strong><br><br>
     【解説】<br>
-    NM₃（トリエチレンテトラミン系）は多座配位子で錯形成が強く、安定度定数が高い。  
-    en（エチレンジアミン）よりもさらに強いキレート効果を示す。
+    多座配位子で錯形成が多い方が強く、安定度定数が高い。  
+    enよりもさらに強いキレート効果を示す。
   </div>
 </div>
 
@@ -1827,6 +1813,19 @@
     【解説】<br>
     電子親和力は電子を受け取るときに放出されるエネルギーで発熱反応。  
     イオン化エネルギーより一般に小さい。
+  </div>
+</div>
+
+<!-- 145 -->
+<div class="question">
+  <p>145. 水素のスペクトル線のうち，可視光領域にある赤，青，藍，紫の色のスペクトル線は，それぞれ①656.2nm, ②486.1nm, ③434.0nm, ④410.1nmの波長を有する。これらの波長は図の上段にあるような比を持つ。</p>
+  <p>分子の数列（9, 16, A, 36)と分母の数列（B, 12, 21,32)から，AとBに相当する数字を予想し，その組み合わせとして正しいものを選択せよ。</p>
+  <img src="C:\Users\kaho owner\OneDrive - 三重大学\3年\html作り\無機化学3.1.png" height="300">
+  <button onclick="toggleAnswer('a45')">答え・解説を表示</button>
+  <div id="a45" class="answer">
+    <strong>答え：A=25, B=5</strong><br><br>
+    【解説】<br>
+    分子：数字^2乗、分母：1×5,2×6,3×7,4×8
   </div>
 </div>
 
